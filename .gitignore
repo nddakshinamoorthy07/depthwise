@@ -1,0 +1,9 @@
+node_modules
+dist
+*.log
+.vercel
+
+# local tooling and working notes (not part of the app)
+prototype/
+REVERSE_ENGINEERING.md
+*.tsbuildinfo

@@ -1,0 +1,14 @@
+[
+  { "id": "ff", "name": "Full frame (35mm)", "w": 36, "h": 24 },
+  { "id": "gfx", "name": "Medium format 44×33", "w": 43.8, "h": 32.9 },
+  { "id": "apsc", "name": "APS-C", "w": 23.5, "h": 15.6 },
+  { "id": "apsc-canon", "name": "APS-C (Canon)", "w": 22.3, "h": 14.9 },
+  { "id": "mft", "name": "Micro Four Thirds", "w": 17.3, "h": 13 },
+  { "id": "1in", "name": "1-inch", "w": 13.2, "h": 8.8 },
+  { "id": "1-1.28", "name": "Phone 1/1.28″", "w": 9.8, "h": 7.4, "note": "flagship phone main camera" },
+  { "id": "1-1.3", "name": "Phone 1/1.3″", "w": 9.6, "h": 7.2, "note": "flagship phone main camera" },
+  { "id": "1-1.56", "name": "Phone 1/1.56″", "w": 8.2, "h": 6.1, "note": "mid-range phone main camera" },
+  { "id": "1-2.55", "name": "Phone 1/2.55″", "w": 5.6, "h": 4.2, "note": "phone ultra-wide / tele" },
+  { "id": "1-3.06", "name": "Phone 1/3.06″", "w": 4.7, "h": 3.5, "note": "phone telephoto" },
+  { "id": "1-3.94", "name": "Phone 1/3.94″", "w": 3.6, "h": 2.7, "note": "small phone telephoto" }
+]

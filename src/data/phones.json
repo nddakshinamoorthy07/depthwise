@@ -1,0 +1,183 @@
+[
+  {
+    "id": "iphone-17-pro",
+    "brand": "Apple",
+    "model": "iPhone 17 Pro",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.5×",
+        "eq": 13,
+        "N": 2.2,
+        "sensor": "1-2.55"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 24,
+        "N": 1.78,
+        "sensor": "1-1.28"
+      },
+      {
+        "name": "Telephoto 4×",
+        "eq": 100,
+        "N": 2.8,
+        "sensor": "1-2.55"
+      }
+    ]
+  },
+  {
+    "id": "pixel-10-pro",
+    "brand": "Google",
+    "model": "Pixel 10 Pro",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.5×",
+        "eq": 12,
+        "N": 1.7,
+        "sensor": "1-2.55"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 25,
+        "N": 1.68,
+        "sensor": "1-1.3"
+      },
+      {
+        "name": "Telephoto 5×",
+        "eq": 113,
+        "N": 2.8,
+        "sensor": "1-2.55"
+      }
+    ]
+  },
+  {
+    "id": "galaxy-s25-ultra",
+    "brand": "Samsung",
+    "model": "Galaxy S25 Ultra",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.6×",
+        "eq": 13,
+        "N": 1.9,
+        "sensor": "1-2.55"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 23,
+        "N": 1.7,
+        "sensor": "1-1.3"
+      },
+      {
+        "name": "Telephoto 3×",
+        "eq": 67,
+        "N": 2.4,
+        "sensor": "1-3.94"
+      },
+      {
+        "name": "Telephoto 5×",
+        "eq": 111,
+        "N": 3.4,
+        "sensor": "1-2.55"
+      }
+    ]
+  },
+  {
+    "id": "iphone-16-pro",
+    "brand": "Apple",
+    "model": "iPhone 16 Pro",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.5×",
+        "eq": 13,
+        "N": 2.2,
+        "sensor": "1-2.55"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 24,
+        "N": 1.78,
+        "sensor": "1-1.28"
+      },
+      {
+        "name": "Telephoto 5×",
+        "eq": 120,
+        "N": 2.8,
+        "sensor": "1-3.06"
+      }
+    ]
+  },
+  {
+    "id": "pixel-9-pro",
+    "brand": "Google",
+    "model": "Pixel 9 Pro",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.5×",
+        "eq": 12,
+        "N": 1.7,
+        "sensor": "1-2.55"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 25,
+        "N": 1.68,
+        "sensor": "1-1.3"
+      },
+      {
+        "name": "Telephoto 5×",
+        "eq": 113,
+        "N": 2.8,
+        "sensor": "1-2.55"
+      }
+    ]
+  },
+  {
+    "id": "galaxy-s24-ultra",
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.6×",
+        "eq": 13,
+        "N": 2.2,
+        "sensor": "1-2.55"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 23,
+        "N": 1.7,
+        "sensor": "1-1.3"
+      },
+      {
+        "name": "Telephoto 3×",
+        "eq": 67,
+        "N": 2.4,
+        "sensor": "1-3.94"
+      },
+      {
+        "name": "Telephoto 5×",
+        "eq": 111,
+        "N": 3.4,
+        "sensor": "1-2.55"
+      }
+    ]
+  },
+  {
+    "id": "midrange-phone",
+    "brand": "Typical",
+    "model": "Mid-range phone",
+    "lenses": [
+      {
+        "name": "Ultra Wide 0.5×",
+        "eq": 14,
+        "N": 2.2,
+        "sensor": "1-3.06"
+      },
+      {
+        "name": "Main 1×",
+        "eq": 26,
+        "N": 1.8,
+        "sensor": "1-1.56"
+      }
+    ]
+  }
+]

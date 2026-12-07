@@ -1,0 +1,6 @@
+prototype
+REVERSE_ENGINEERING.md
+tsconfig.tsbuildinfo
+node_modules
+dist
+*.log

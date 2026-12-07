@@ -1,0 +1,70 @@
+{
+  "fe": [
+    { "name": "FE 24-70mm F2.8 GM II", "min": 24, "max": 70, "wide": 2.8, "close": [0.21, 0.3], "minN": 22 },
+    { "name": "FE 28-70mm F3.5-5.6 (kit)", "min": 28, "max": 70, "wide": 3.5, "tele": 5.6, "close": [0.3, 0.45], "minN": 22 },
+    { "name": "FE 70-200mm F2.8 GM II", "min": 70, "max": 200, "wide": 2.8, "close": [0.4, 0.82], "minN": 22 },
+    { "name": "FE 16-35mm F2.8 GM II", "min": 16, "max": 35, "wide": 2.8, "close": [0.22, 0.22], "minN": 22 },
+    { "name": "FE 35mm F1.8", "min": 35, "max": 35, "wide": 1.8, "close": 0.22, "minN": 22 },
+    { "name": "FE 50mm F1.8", "min": 50, "max": 50, "wide": 1.8, "close": 0.45, "minN": 22 },
+    { "name": "FE 85mm F1.4 GM II", "min": 85, "max": 85, "wide": 1.4, "close": 0.85, "minN": 16 },
+    { "name": "FE 135mm F1.8 GM", "min": 135, "max": 135, "wide": 1.8, "close": 0.7, "minN": 22 },
+    { "name": "FE 90mm F2.8 Macro G", "min": 90, "max": 90, "wide": 2.8, "close": 0.28, "minN": 22, "mag": 1 }
+  ],
+  "e-apsc": [
+    { "name": "E PZ 16-50mm F3.5-5.6 (kit)", "min": 16, "max": 50, "wide": 3.5, "tele": 5.6, "close": [0.25, 0.3], "minN": 22 },
+    { "name": "E 16-55mm F2.8 G", "min": 16, "max": 55, "wide": 2.8, "close": [0.22, 0.33], "minN": 22 },
+    { "name": "Sigma 30mm F1.4 DC DN", "min": 30, "max": 30, "wide": 1.4, "close": 0.3, "minN": 16 },
+    { "name": "Sigma 56mm F1.4 DC DN", "min": 56, "max": 56, "wide": 1.4, "close": 0.5, "minN": 16 }
+  ],
+  "rf": [
+    { "name": "RF 24-70mm F2.8 L", "min": 24, "max": 70, "wide": 2.8, "close": [0.21, 0.38], "minN": 22 },
+    { "name": "RF 24-105mm F4-7.1 (kit)", "min": 24, "max": 105, "wide": 4, "tele": 7.1, "close": [0.2, 0.34], "minN": 22 },
+    { "name": "RF 70-200mm F2.8 L", "min": 70, "max": 200, "wide": 2.8, "close": 0.7, "minN": 32 },
+    { "name": "RF 50mm F1.8 STM", "min": 50, "max": 50, "wide": 1.8, "close": 0.3, "minN": 22 },
+    { "name": "RF 85mm F1.2 L", "min": 85, "max": 85, "wide": 1.2, "close": 0.85, "minN": 16 },
+    { "name": "RF 135mm F1.8 L", "min": 135, "max": 135, "wide": 1.8, "close": 0.7, "minN": 22 }
+  ],
+  "rf-s": [
+    { "name": "RF-S 18-45mm F4.5-6.3 (kit)", "min": 18, "max": 45, "wide": 4.5, "tele": 6.3, "close": [0.2, 0.3], "minN": 22 },
+    { "name": "RF-S 55-210mm F5-7.1", "min": 55, "max": 210, "wide": 5, "tele": 7.1, "close": [0.7, 0.92], "minN": 32 }
+  ],
+  "z": [
+    { "name": "Z 24-70mm f/2.8 S", "min": 24, "max": 70, "wide": 2.8, "close": 0.38, "minN": 22 },
+    { "name": "Z 24-120mm f/4 S", "min": 24, "max": 120, "wide": 4, "close": 0.35, "minN": 22 },
+    { "name": "Z 70-200mm f/2.8 VR S", "min": 70, "max": 200, "wide": 2.8, "close": [0.5, 1.0], "minN": 22 },
+    { "name": "Z 40mm f/2", "min": 40, "max": 40, "wide": 2, "close": 0.29, "minN": 16 },
+    { "name": "Z 50mm f/1.8 S", "min": 50, "max": 50, "wide": 1.8, "close": 0.4, "minN": 16 },
+    { "name": "Z 85mm f/1.2 S", "min": 85, "max": 85, "wide": 1.2, "close": 0.85, "minN": 16 }
+  ],
+  "z-dx": [
+    { "name": "Z DX 16-50mm f/3.5-6.3 (kit)", "min": 16, "max": 50, "wide": 3.5, "tele": 6.3, "close": [0.25, 0.3], "minN": 22 },
+    { "name": "Z DX 24mm f/1.7", "min": 24, "max": 24, "wide": 1.7, "close": 0.18, "minN": 16 }
+  ],
+  "x": [
+    { "name": "XF 16-80mm F4", "min": 16, "max": 80, "wide": 4, "close": 0.35, "minN": 22 },
+    { "name": "XF 16-55mm F2.8 R LM WR II", "min": 16, "max": 55, "wide": 2.8, "close": [0.3, 0.35], "minN": 22 },
+    { "name": "XF 23mm F1.4 R LM WR", "min": 23, "max": 23, "wide": 1.4, "close": 0.19, "minN": 16 },
+    { "name": "XF 33mm F1.4 R LM WR", "min": 33, "max": 33, "wide": 1.4, "close": 0.3, "minN": 16 },
+    { "name": "XF 56mm F1.2 R WR", "min": 56, "max": 56, "wide": 1.2, "close": 0.5, "minN": 16 }
+  ],
+  "fixed-x100": [{ "name": "Built-in 23mm F2", "min": 23, "max": 23, "wide": 2, "close": 0.1, "minN": 16 }],
+  "g": [
+    { "name": "GF 32-64mm F4", "min": 32, "max": 64, "wide": 4, "close": [0.5, 0.6], "minN": 32 },
+    { "name": "GF 55mm F1.7", "min": 55, "max": 55, "wide": 1.7, "close": 0.5, "minN": 22 },
+    { "name": "GF 110mm F2", "min": 110, "max": 110, "wide": 2, "close": 0.9, "minN": 22 }
+  ],
+  "mft": [
+    { "name": "Leica 12-60mm F2.8-4", "min": 12, "max": 60, "wide": 2.8, "tele": 4, "close": 0.2, "minN": 22 },
+    { "name": "12-40mm F2.8 PRO", "min": 12, "max": 40, "wide": 2.8, "close": 0.2, "minN": 22 },
+    { "name": "Leica 25mm F1.4", "min": 25, "max": 25, "wide": 1.4, "close": 0.3, "minN": 16 },
+    { "name": "42.5mm F1.7", "min": 42.5, "max": 42.5, "wide": 1.7, "close": 0.31, "minN": 22 },
+    { "name": "Leica 10-25mm F1.7", "min": 10, "max": 25, "wide": 1.7, "close": 0.28, "minN": 16 }
+  ],
+  "l": [
+    { "name": "Lumix S 20-60mm F3.5-5.6 (kit)", "min": 20, "max": 60, "wide": 3.5, "tele": 5.6, "close": [0.15, 0.4], "minN": 22 },
+    { "name": "Lumix S PRO 24-70mm F2.8", "min": 24, "max": 70, "wide": 2.8, "close": 0.37, "minN": 22 },
+    { "name": "Sigma 85mm F1.4 DG DN Art", "min": 85, "max": 85, "wide": 1.4, "close": 0.85, "minN": 16 },
+    { "name": "Lumix S 50mm F1.8", "min": 50, "max": 50, "wide": 1.8, "close": 0.45, "minN": 22 }
+  ],
+  "fixed-rx100": [{ "name": "Built-in 24-200mm F2.8-4.5", "min": 9, "max": 72, "wide": 2.8, "tele": 4.5, "close": [0.08, 1.0], "minN": 11 }]
+}

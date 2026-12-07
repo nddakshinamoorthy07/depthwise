@@ -1,0 +1,22 @@
+[
+  { "id": "sony-a7v", "brand": "Sony", "model": "Alpha 7 V", "sensor": "ff", "mounts": ["fe"] },
+  { "id": "sony-a7iv", "brand": "Sony", "model": "Alpha 7 IV", "sensor": "ff", "mounts": ["fe"] },
+  { "id": "sony-a7cii", "brand": "Sony", "model": "Alpha 7C II", "sensor": "ff", "mounts": ["fe"] },
+  { "id": "sony-a6700", "brand": "Sony", "model": "Alpha 6700", "sensor": "apsc", "mounts": ["e-apsc", "fe"] },
+  { "id": "sony-zve10ii", "brand": "Sony", "model": "ZV-E10 II", "sensor": "apsc", "mounts": ["e-apsc", "fe"] },
+  { "id": "canon-r6iii", "brand": "Canon", "model": "EOS R6 Mark III", "sensor": "ff", "mounts": ["rf"] },
+  { "id": "canon-r6ii", "brand": "Canon", "model": "EOS R6 Mark II", "sensor": "ff", "mounts": ["rf"] },
+  { "id": "canon-r8", "brand": "Canon", "model": "EOS R8", "sensor": "ff", "mounts": ["rf"] },
+  { "id": "canon-r50", "brand": "Canon", "model": "EOS R50", "sensor": "apsc-canon", "mounts": ["rf-s", "rf"] },
+  { "id": "nikon-z6iii", "brand": "Nikon", "model": "Z6III", "sensor": "ff", "mounts": ["z"] },
+  { "id": "nikon-z5ii", "brand": "Nikon", "model": "Z5II", "sensor": "ff", "mounts": ["z"] },
+  { "id": "nikon-zf", "brand": "Nikon", "model": "Zf", "sensor": "ff", "mounts": ["z"] },
+  { "id": "nikon-z50ii", "brand": "Nikon", "model": "Z50II", "sensor": "apsc", "mounts": ["z-dx", "z"] },
+  { "id": "fuji-xt5", "brand": "Fujifilm", "model": "X-T5", "sensor": "apsc", "mounts": ["x"] },
+  { "id": "fuji-x100vi", "brand": "Fujifilm", "model": "X100VI", "sensor": "apsc", "mounts": ["fixed-x100"] },
+  { "id": "fuji-gfx100sii", "brand": "Fujifilm", "model": "GFX100S II", "sensor": "gfx", "mounts": ["g"] },
+  { "id": "pana-gh7", "brand": "Panasonic", "model": "Lumix GH7", "sensor": "mft", "mounts": ["mft"] },
+  { "id": "pana-s5ii", "brand": "Panasonic", "model": "Lumix S5 II", "sensor": "ff", "mounts": ["l"] },
+  { "id": "om-1ii", "brand": "OM System", "model": "OM-1 Mark II", "sensor": "mft", "mounts": ["mft"] },
+  { "id": "sony-rx100vii", "brand": "Sony", "model": "RX100 VII", "sensor": "1in", "mounts": ["fixed-rx100"] }
+]
